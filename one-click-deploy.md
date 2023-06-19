@@ -1,4 +1,6 @@
-请阅读 https://github.com/ConnectAI-E/MidJourney-Web，并为我写一个bash的交互式部署脚本。
+author:gpt4
+
+请阅读 https://github.com/ConnectAI-E/MidJourney-Web 并为我写一个bash的交互式部署脚本。
 
 > 这个脚本将会检查并创建必要的文件夹，然后下载并设置 Midjourney-Web 项目。此外，它还会检查并安装必要的依赖项。
 
