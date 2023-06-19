@@ -33,7 +33,7 @@ fi
 if ! command -v node &> /dev/null
 then
     echo "Node.js is not installed. Installing Node.js..."
-    curl -sL https://rpm.nodesource.com/setup_14.x | sudo bash -
+    curl -sL https://rpm.nodesource.com/setup_18.x | sudo bash -
     sudo yum install -y nodejs
     echo "Node.js installed successfully."
 else
